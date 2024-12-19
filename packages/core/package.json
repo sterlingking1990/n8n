@@ -1,6 +1,6 @@
 {
   "name": "n8n-core",
-  "version": "1.72.0",
+  "version": "1.73.0",
   "description": "Core functionality of n8n",
   "main": "dist/index",
   "types": "dist/index.d.ts",
@@ -12,8 +12,8 @@
   "scripts": {
     "clean": "rimraf dist .turbo",
     "typecheck": "tsc --noEmit",
-    "build": "tsc -p tsconfig.build.json && tsc-alias -p tsconfig.build.json",
-    "dev": "pnpm watch",
+    "build": "node init && tsc -p tsconfig.build.json && tsc-alias -p tsconfig.build.json",
+    "dev": "node init && pnpm watch",
     "format": "biome format --write .",
     "format:check": "biome ci .",
     "lint": "eslint . --quiet",
